@@ -1,0 +1,11 @@
+streamlit
+pdfplumber
+docx2txt
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+fpdf
+nltk
